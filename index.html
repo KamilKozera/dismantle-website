@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dismantle: read one thing at a time</title>
+  <meta name="description" content="Dismantle dims everything on your Windows screen except what you're reading: one line, one sentence or one paragraph. Made for people with ADHD.">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#22303B">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dismantle: read one thing at a time">
+  <meta property="og:description" content="Dims everything on your screen except what you're reading. Made for people with ADHD.">
+  <meta property="og:url" content="https://kamilkozera.github.io/dismantle-website/">
+  <meta property="og:image" content="https://kamilkozera.github.io/dismantle-website/assets/social-preview.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://kamilkozera.github.io/dismantle-website/">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/style.css">
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="site-header" data-window>
+    <div class="wrap header-row">
+      <a class="brand" href="./" aria-label="Dismantle">
+        <img src="assets/logo.svg" width="32" height="32" alt="">
+        <span>Dismantle</span>
+      </a>
+      <nav class="header-links">
+        <button type="button" class="lang" data-lang-switch lang="pl">Polski</button>
+        <a href="https://github.com/KamilKozera/dismantle">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" data-window>
+      <div class="wrap">
+        <h1 class="readable" data-i18n="hero.title">Read one thing at a time.</h1>
+        <p class="lead readable" data-i18n="hero.lead">Dismantle dims everything on your screen except what you're reading: one line, one sentence or one paragraph. Made for people with ADHD, helpful for anyone who reads a lot.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://github.com/KamilKozera/dismantle/releases/latest" data-i18n="hero.download">Download for Windows</a>
+          <a class="btn btn-quiet" href="https://github.com/KamilKozera/dismantle" data-i18n="hero.github">See it on GitHub</a>
+        </div>
+        <p class="facts readable" data-i18n="hero.facts">Free for personal use · Windows 10 and 11 · No account, works offline</p>
+
+        <aside class="try card" data-element>
+          <h2 class="try-title readable" data-i18n="try.title">This page works like Dismantle</h2>
+          <p class="readable only-pointer" data-i18n-html="try.text">Move your mouse over any sentence. Tap <kbd>Right Ctrl</kbd> to turn dimming on or off, and hold it to peek at the whole page.</p>
+          <p class="readable only-touch" data-i18n="try.touch">Scroll slowly and the sentence near the middle of the screen stays bright. Tap any text to light it up.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" data-window>
+      <div class="wrap">
+        <h2 class="readable" data-i18n="why.title">Why it helps</h2>
+        <p class="readable" data-i18n="why.p1">Walls of text pull your attention in every direction. Your eyes jump between lines, you lose your place, and you read the same sentence three times.</p>
+        <p class="readable" data-i18n="why.p2">Dismantle puts a soft, dark layer over the screen and leaves only the part you're reading bright. Everything else is still there, just quieter. Your eyes know where to go next.</p>
+      </div>
+    </section>
+
+    <section class="section" data-window id="modes">
+      <div class="wrap">
+        <h2 class="readable" data-i18n="modes.title">Five ways to focus</h2>
+        <p class="readable" data-i18n="modes.lead">Pick one, or save your favorites as profiles. Click a card to try it on this page.</p>
+        <div class="modes">
+          <button type="button" class="mode-card card" data-element data-try-mode="text">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 10h16M4 14h10" /><rect x="2.5" y="8" width="19" height="4" rx="2" class="fill" /></svg>
+            <span class="mode-name" data-i18n="mode.text">Text under mouse</span>
+            <span class="mode-desc" data-i18n="mode.text.desc">The line, sentence or paragraph under the mouse. Works in any app, also in PDFs and on slides.</span>
+          </button>
+          <button type="button" class="mode-card card" data-element data-try-mode="spotlight">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="4" /><circle cx="12" cy="12" r="2.2" class="fill" /></svg>
+            <span class="mode-name" data-i18n="mode.spotlight">Spotlight</span>
+            <span class="mode-desc" data-i18n="mode.spotlight.desc">A soft bright box follows the mouse.</span>
+          </button>
+          <button type="button" class="mode-card card" data-element data-try-mode="ruler">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="9" width="19" height="6" rx="2" class="fill" /><path d="M2.5 5h19M2.5 19h19" /></svg>
+            <span class="mode-name" data-i18n="mode.ruler">Reading ruler</span>
+            <span class="mode-desc" data-i18n="mode.ruler.desc">A bright strip for reading line by line.</span>
+          </button>
+          <button type="button" class="mode-card card" data-element data-try-mode="element">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3" /><rect x="8" y="8" width="8" height="8" rx="1.5" class="fill" /></svg>
+            <span class="mode-name" data-i18n="mode.element">Element under mouse</span>
+            <span class="mode-desc" data-i18n="mode.element.desc">One image, table or list item at a time.</span>
+          </button>
+          <button type="button" class="mode-card card" data-element data-try-mode="window">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="2" /><path d="M3 8.5h18" /></svg>
+            <span class="mode-name" data-i18n="mode.window">Active window</span>
+            <span class="mode-desc" data-i18n="mode.window.desc">Only the window you work in stays bright. On this page: the section under the mouse.</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" data-window>
+      <div class="wrap">
+        <h2 class="readable" data-i18n="key.title">One key does it all</h2>
+        <p class="readable" data-i18n="key.lead">No menus to open while you read. Everything starts with one key.</p>
+        <ul class="keys">
+          <li class="key-row" data-element><span class="combo"><kbd data-i18n="kbd.rctrl">Right Ctrl</kbd></span><span class="readable" data-i18n="key.tap">Tap: dimming on or off</span></li>
+          <li class="key-row" data-element><span class="combo"><kbd data-i18n="kbd.rctrl">Right Ctrl</kbd><span class="hold" data-i18n="kbd.hold">hold</span></span><span class="readable" data-i18n="key.hold">Hold: peek at the whole screen</span></li>
+          <li class="key-row" data-element><span class="combo"><kbd data-i18n="kbd.rctrl">Right Ctrl</kbd>+<kbd>M</kbd></span><span class="readable" data-i18n="key.mode">Next mode</span></li>
+          <li class="key-row" data-element><span class="combo"><kbd data-i18n="kbd.rctrl">Right Ctrl</kbd>+<kbd>↓</kbd><kbd>↑</kbd></span><span class="readable" data-i18n="key.next">Next or previous sentence</span></li>
+          <li class="key-row" data-element><span class="combo"><kbd data-i18n="kbd.rctrl">Right Ctrl</kbd>+<kbd>1…9</kbd></span><span class="readable" data-i18n="key.profiles">Switch profiles (in the app)</span></li>
+        </ul>
+        <p class="readable note" data-i18n="key.note">All of these work on this page too, except profiles. Right Ctrl busy with something else? In the app you can pick another key.</p>
+      </div>
+    </section>
+
+    <section class="section" data-window>
+      <div class="wrap">
+        <h2 class="readable" data-i18n="calm.title">Calm by design</h2>
+        <div class="points">
+          <div class="point" data-element><h3 class="readable" data-i18n="calm.private">Private</h3><p class="readable" data-i18n="calm.private.text">Text recognition runs on your computer. No account, no tracking, nothing is sent anywhere.</p></div>
+          <div class="point" data-element><h3 class="readable" data-i18n="calm.light">Light</h3><p class="readable" data-i18n="calm.light.text">Drawn by the graphics card. It never blocks the mouse and uses no CPU while it's off.</p></div>
+          <div class="point" data-element><h3 class="readable" data-i18n="calm.everywhere">Works everywhere</h3><p class="readable" data-i18n="calm.everywhere.text">Browsers, PDFs, Word, OneNote, Notion, slides and chat apps.</p></div>
+          <div class="point" data-element><h3 class="readable" data-i18n="calm.languages">Seven languages</h3><p class="readable" data-i18n="calm.languages.text">English, Polski, Deutsch, Français, Español, Italiano, Русский.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" data-window>
+      <div class="wrap">
+        <h2 class="readable" data-i18n="shots.title">Simple to set up</h2>
+        <p class="readable" data-i18n="shots.text">A short tour on the first start, then the app waits quietly in the tray. The settings show what matters first; everything else is one click away.</p>
+        <figure class="shot" data-element>
+          <img src="assets/settings-profiles-en.png" width="1084" height="781" loading="lazy" alt="The Dismantle settings window: a list of profiles, a live preview and the five modes" data-i18n-alt="shots.alt" data-i18n-src="shots.src">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" data-window id="license">
+      <div class="wrap">
+        <h2 class="readable" data-i18n="license.title">Free for personal use</h2>
+        <p class="readable" data-i18n="license.text">Dismantle is free for personal use and for schools, charities and public institutions, under the PolyForm Noncommercial license.</p>
+        <p class="readable" data-i18n="license.commercial">Using it at work in a company? A commercial license is available, and it supports further development.</p>
+        <div class="actions">
+          <a class="btn btn-quiet" href="https://github.com/KamilKozera/dismantle/issues/new?title=Commercial%20license" data-i18n="license.button">Ask about a commercial license</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" data-window>
+      <div class="wrap">
+        <h2 class="readable" data-i18n="faq.title">Questions</h2>
+        <details data-element>
+          <summary class="readable" data-i18n="faq.q1">Does it work on Mac or Linux?</summary>
+          <p class="readable" data-i18n="faq.a1">Not yet. Dismantle is made for Windows 10 (version 2004 or newer) and Windows 11.</p>
+        </details>
+        <details data-element>
+          <summary class="readable" data-i18n="faq.q2">Does it read my screen?</summary>
+          <p class="readable" data-i18n="faq.a2">Only in the text mode, and only on your computer. The recognized text stays in memory and is not sent anywhere.</p>
+        </details>
+        <details data-element>
+          <summary class="readable" data-i18n="faq.q3">Will it slow my computer down?</summary>
+          <p class="readable" data-i18n="faq.a3">No. The dimming is drawn by the graphics card, and while it's off the app just waits in the tray.</p>
+        </details>
+        <details data-element>
+          <summary class="readable" data-i18n="faq.q4">Is it really free?</summary>
+          <p class="readable" data-i18n="faq.a4">Yes, for personal use and for noncommercial organizations. Companies need a commercial license.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section cta" data-window>
+      <div class="wrap">
+        <h2 class="readable" data-i18n="cta.title">Ready to try it?</h2>
+        <p class="readable" data-i18n="cta.text">Download it, tap Right Ctrl, and read one sentence at a time.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://github.com/KamilKozera/dismantle/releases/latest" data-i18n="hero.download">Download for Windows</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" data-window>
+    <div class="wrap footer-row">
+      <span>© 2026 Kamil Kozera</span>
+      <a href="https://github.com/KamilKozera/dismantle/blob/main/LICENSE" data-i18n="footer.license">License</a>
+      <a href="https://github.com/KamilKozera/dismantle">GitHub</a>
+      <span class="footer-note" data-i18n="footer.note">This website uses no cookies and no tracking.</span>
+    </div>
+  </footer>
+
+  <!-- Pasek sterowania przyciemnianiem (jak menu w zasobniku programu); zawsze jasny, ponad nakładką. -->
+  <div class="demo-bar" role="toolbar" aria-label="Dimming" data-i18n-aria="bar.label" hidden>
+    <button type="button" class="demo-toggle" aria-pressed="true" aria-label="Dimming" data-i18n-aria="bar.toggle"><span class="led" aria-hidden="true"></span><span class="demo-state" data-i18n="bar.toggle">Dimming</span></button>
+    <div class="demo-modes" role="group" aria-label="Mode" data-i18n-aria="bar.mode">
+      <button type="button" aria-pressed="false" data-mode="text" data-i18n-title="mode.text"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 10h16M4 14h10" /><rect x="2.5" y="8" width="19" height="4" rx="2" class="fill" /></svg></button>
+      <button type="button" aria-pressed="false" data-mode="spotlight" data-i18n-title="mode.spotlight"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="4" /><circle cx="12" cy="12" r="2.2" class="fill" /></svg></button>
+      <button type="button" aria-pressed="false" data-mode="ruler" data-i18n-title="mode.ruler"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="9" width="19" height="6" rx="2" class="fill" /><path d="M2.5 5h19M2.5 19h19" /></svg></button>
+      <button type="button" aria-pressed="false" data-mode="element" data-i18n-title="mode.element"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3" /><rect x="8" y="8" width="8" height="8" rx="1.5" class="fill" /></svg></button>
+      <button type="button" aria-pressed="false" data-mode="window" data-i18n-title="mode.window"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="2" /><path d="M3 8.5h18" /></svg></button>
+    </div>
+    <div class="demo-units" role="group" aria-label="Light up" data-i18n-aria="bar.unit">
+      <button type="button" aria-pressed="false" data-unit="line" data-i18n="unit.line">Line</button>
+      <button type="button" aria-pressed="false" data-unit="sentence" data-i18n="unit.sentence">Sentence</button>
+      <button type="button" aria-pressed="false" data-unit="paragraph" data-i18n="unit.paragraph">Paragraph</button>
+    </div>
+  </div>
+  <div class="osd" role="status" aria-live="polite"></div>
+
+  <script src="assets/strings.js"></script>
+  <script src="assets/dismantle.js"></script>
+</body>
+</html>
