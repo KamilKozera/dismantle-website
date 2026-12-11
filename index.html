@@ -44,9 +44,10 @@
         <h1 class="readable" data-i18n="hero.title">Read one thing at a time.</h1>
         <p class="lead readable" data-i18n="hero.lead">Dismantle dims everything on your screen except what you're reading: one line, one sentence or one paragraph. Made for people with ADHD, helpful for anyone who reads a lot.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="https://github.com/KamilKozera/dismantle/releases/latest" data-i18n="hero.download">Download for Windows</a>
+          <a class="btn btn-primary" href="https://github.com/KamilKozera/dismantle/releases/latest" data-download data-i18n="hero.download">Download for Windows</a>
           <a class="btn btn-quiet" href="https://github.com/KamilKozera/dismantle" data-i18n="hero.github">See it on GitHub</a>
         </div>
+        <p class="download-note readable" data-download-note hidden data-i18n="download.note">The download has started. If Windows warns that the publisher is unknown, click More info, then Run anyway.</p>
         <p class="facts readable" data-i18n="hero.facts">Free for personal use · Windows 10 and 11 · No account, works offline</p>
 
         <aside class="try card" data-element>
@@ -166,6 +167,10 @@
           <summary class="readable" data-i18n="faq.q4">Is it really free?</summary>
           <p class="readable" data-i18n="faq.a4">Yes, for personal use and for noncommercial organizations. Companies need a commercial license.</p>
         </details>
+        <details data-element>
+          <summary class="readable" data-i18n="faq.q5">Windows warns about an unknown publisher. Is it safe?</summary>
+          <p class="readable" data-i18n="faq.a5">Dismantle isn't signed with a paid certificate yet, so Windows SmartScreen may warn the first time you run it. Click More info, then Run anyway. The whole source code is public on GitHub, and the app doesn't connect to the internet.</p>
+        </details>
       </div>
     </section>
 
@@ -174,8 +179,9 @@
         <h2 class="readable" data-i18n="cta.title">Ready to try it?</h2>
         <p class="readable" data-i18n="cta.text">Download it, tap Right Ctrl, and read one sentence at a time.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="https://github.com/KamilKozera/dismantle/releases/latest" data-i18n="hero.download">Download for Windows</a>
+          <a class="btn btn-primary" href="https://github.com/KamilKozera/dismantle/releases/latest" data-download data-i18n="hero.download">Download for Windows</a>
         </div>
+        <p class="download-note readable" data-download-note hidden data-i18n="download.note">The download has started. If Windows warns that the publisher is unknown, click More info, then Run anyway.</p>
       </div>
     </section>
   </main>
@@ -209,5 +215,6 @@
 
   <script src="assets/strings.js"></script>
   <script src="assets/dismantle.js"></script>
+  <script src="assets/download.js"></script>
 </body>
 </html>

@@ -101,6 +101,9 @@ window.DISMANTLE_STRINGS = {
     'faq.a3': 'Nie. Przyciemnienie rysuje karta graficzna, a gdy jest wyłączone, program po prostu czeka w zasobniku.',
     'faq.q4': 'Czy to naprawdę za darmo?',
     'faq.a4': 'Tak, do użytku osobistego i dla organizacji niekomercyjnych. Firmy potrzebują licencji komercyjnej.',
+    'faq.q5': 'Windows ostrzega przed nieznanym wydawcą. Czy to bezpieczne?',
+    'faq.a5': 'Dismantle nie jest jeszcze podpisany płatnym certyfikatem, więc przy pierwszym uruchomieniu Windows SmartScreen może pokazać ostrzeżenie. Kliknij „Więcej informacji”, a potem „Uruchom mimo to”. Cały kod źródłowy jest publiczny na GitHubie, a program nie łączy się z internetem.',
+    'download.note': 'Pobieranie się zaczęło. Jeśli Windows ostrzeże przed nieznanym wydawcą, kliknij „Więcej informacji”, a potem „Uruchom mimo to”.',
 
     'cta.title': 'Chcesz spróbować?',
     'cta.text': 'Pobierz, naciśnij prawy Ctrl i czytaj zdanie po zdaniu.',
