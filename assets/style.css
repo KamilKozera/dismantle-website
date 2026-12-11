@@ -75,6 +75,7 @@ kbd {
 .hero { padding: 64px 0 40px; }
 .lead { font-size: clamp(19px, 2.2vw, 22px); color: var(--ink-soft); max-width: 640px; }
 .facts { font-size: 15px; color: var(--ink-faint); margin-top: 14px; }
+.download-note { font-size: 15px; color: var(--ink-soft); margin-top: 12px; }
 
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 26px 0 4px; }
 .btn {
